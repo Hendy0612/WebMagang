@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="bootstrap-5.3.6-dist/css/bootstrap.min.css" />
+  </head>
+  <body
+    class="bg-light d-flex justify-content-center align-items-center vh-100"
+  >
+    <div
+      class="card shadow-sm p-4"
+      style="width: 100%; max-width: 400px; border-radius: 12px"
+    >
+      <h4 class="text-center mb-4 fw-bold">Login</h4>
+
+      <!-- Form mengarahkan ke dashboard.html -->
+      <form action="Beranda.html" method="get">
+        <div class="mb-3">
+          <label for="username" class="form-label">Username/NIM</label>
+          <input
+            type="text"
+            class="form-control"
+            id="username"
+            placeholder="Masukkan username atau NIM"
+            required
+          />
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input
+            type="password"
+            class="form-control"
+            id="password"
+            placeholder="••••••••"
+            required
+          />
+        </div>
+
+        <div class="d-grid">
+          <button
+            type="submit"
+            class="btn btn-primary"
+            style="background-color: #a855f7; border: none"
+          >
+            Masuk
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <script src="bootstrap-5.3.6-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
